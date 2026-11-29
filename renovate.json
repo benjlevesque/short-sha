@@ -14,7 +14,8 @@
     {
       "description": "Automerge non-major updates",
       "matchUpdateTypes": ["minor", "patch"],
-      "automerge": true
+      "automerge": true,
+      "schedule": ["* 21-23 * * 0"]
     }
   ],
   "minimumReleaseAge": "3 days"
